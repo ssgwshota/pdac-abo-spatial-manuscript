@@ -1,0 +1,182 @@
+{
+  "schema": "v7_prj2_code_provenance_candidate/1",
+  "record_status": "candidate_not_scientifically_adopted",
+  "project": {
+    "project_id": "PRJ2",
+    "display_name": "Project2｜膵癌Xenium・ABO / TLS論文化",
+    "project_id_basis": "Existing V7 Research/PRJ2 fixed project ID; no new Project ID assigned."
+  },
+  "board_task_reference": {
+    "task_id": "workflow-p2-cloud",
+    "title": "P2：投入driver修正・回帰試験完了",
+    "relation": "Related driver work record; the code-generation receipts do not record this board task ID, so exact origin-task linkage is unverified."
+  },
+  "github": {
+    "repository": "ssgw0705/pdac-abo-spatial-manuscript",
+    "visibility": "private",
+    "base_branch": "main",
+    "base_commit": "c26ae60e9e111fd5c3094f94f10a449f5b0b1099",
+    "new_branch": "review/prj2-abotls-code-candidate-20261014"
+  },
+  "naming": {
+    "original_filenames": "Preserved verbatim.",
+    "rule_name": "Not assigned; no per-file V7 Code catalog alias was verified for these generated files.",
+    "existing_v7_rule": "PRJ番号_工程_処理名.拡張子 is a separate naming convention; this PR does not rename or assign new aliases."
+  },
+  "files": [
+    {
+      "original_name": "Config_P2.R",
+      "repository_path": "p2/Config_P2.R",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "bc1ac9b9bde228ce3ae840e23689f2477c4afcc2ff7f9c80bddf8dc6742add8c",
+      "generation_role": "driver",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/ec72df5f",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "12da13b4c4eb37e8e4d65185c07c4ef77ce91d3878361bd834deb1160faa5d39",
+      "response_sha256": "111bd78f22eb2b6fde5fd31ae8ffcee86e909d1fc91f767da9ac7e20c106bc07",
+      "generation_started_at_utc": "2026-10-08T19:48:56.147509+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:53:52.328527+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": null,
+      "source_git_commit": "not_recorded"
+    },
+    {
+      "original_name": "README_P2.md",
+      "repository_path": "p2/README_P2.md",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "e6f72eb43152e167b598d55a79cddead914424a8a66435bb883cbf8fef10ca3b",
+      "generation_role": "driver",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/ec72df5f",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "12da13b4c4eb37e8e4d65185c07c4ef77ce91d3878361bd834deb1160faa5d39",
+      "response_sha256": "111bd78f22eb2b6fde5fd31ae8ffcee86e909d1fc91f767da9ac7e20c106bc07",
+      "generation_started_at_utc": "2026-10-08T19:48:56.147509+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:53:52.328527+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": null,
+      "source_git_commit": "not_recorded"
+    },
+    {
+      "original_name": "p2_driver.R",
+      "repository_path": "p2/p2_driver.R",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "a066d20468d490cb11f7b11ebc4e76e3f0627a3435f02bbf6bd74d3fa22808bf",
+      "generation_role": "driver",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/ec72df5f",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "12da13b4c4eb37e8e4d65185c07c4ef77ce91d3878361bd834deb1160faa5d39",
+      "response_sha256": "111bd78f22eb2b6fde5fd31ae8ffcee86e909d1fc91f767da9ac7e20c106bc07",
+      "generation_started_at_utc": "2026-10-08T19:48:56.147509+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:53:52.328527+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": null,
+      "source_git_commit": "not_recorded"
+    },
+    {
+      "original_name": "p2_expression_summary.R",
+      "repository_path": "p2/p2_expression_summary.R",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "99c8d2255dbf26826f1999d297ffc97eaea0adfec78413f6df120a2af8881898",
+      "generation_role": "expression",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/6c5b43a2",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "2cc27c3df699f09a55ae59df9730920bc73700d2f673395a9f42aaa646f86772",
+      "response_sha256": "6f0775e7ec1ed4548116ec0d136dc8262cbfd05ee1f72d7e66946a11e4b90a66",
+      "generation_started_at_utc": "2026-10-08T19:19:20.570449+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:20:19.326243+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": false,
+      "source_git_commit": "not_recorded"
+    },
+    {
+      "original_name": "p2_fixed_score.R",
+      "repository_path": "p2/p2_fixed_score.R",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "efe8a010026421e7fd0973331d99839fc49c6e5ece723dad78c4972dcae2d34d",
+      "generation_role": "score",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/681b7b2c",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "610bbdd40dc9d51100801d6de88818fcfeb08a9000fde9f325abb74fb67a4fbc",
+      "response_sha256": "0cec3824150748a8959d8554911be8b49a91ccf4a477b5a604d5f70c665cad04",
+      "generation_started_at_utc": "2026-10-08T19:28:44.874861+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:29:36.609372+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": null,
+      "source_git_commit": "not_recorded"
+    },
+    {
+      "original_name": "p2_spatial_niche.R",
+      "repository_path": "p2/p2_spatial_niche.R",
+      "rule_name": null,
+      "rule_name_status": "not_registered_in_source_code_catalog; filename preserved verbatim",
+      "sha256": "35b21842dbe603fb28a95fc96c45013367a3c6114d921381a1fb4c0ad0070d41",
+      "generation_role": "spatial",
+      "generator": "Claude Code CLI (existing local receipt)",
+      "private_origin_ref": "private-local:claude-cli/6190ebb0",
+      "native_conversation_id": "not_recorded",
+      "request_sha256": "8439ba74693be9f35d4a1ea0c7d6c73ef9965cdd153d4ca72d378ea8aa448668",
+      "response_sha256": "2603928f0acab4a9a58dfa7025fb6b4b27050d37370a8ce02f781fdecf37e93d",
+      "generation_started_at_utc": "2026-10-08T19:38:14.546884+00:00",
+      "generation_ended_at_utc": "2026-10-08T19:39:32.208137+00:00",
+      "code_executed_in_generation": false,
+      "research_data_read_in_generation": null,
+      "source_git_commit": "not_recorded"
+    }
+  ],
+  "config_template": {
+    "repository_path": "p2/Config_P2.R",
+    "template_only": true,
+    "sensitive_values_or_data_paths_present": false,
+    "external_inputs": [
+      "counts_rds + counts_md5 (sparse raw count matrix)",
+      "meta_rds + meta_md5 (cell metadata)",
+      "optional owner-supplied logCPM table + expected MD5 and fixed gene vectors",
+      "optional canonical spatial metadata + expected MD5"
+    ],
+    "outputs": "One new output_dir per panel/run; status, input/code checksums, configured vs measured resources and requested summary tables are described in p2/README_P2.md."
+  },
+  "run_linkage": {
+    "run_id": null,
+    "status": "No Run ID is linked to these exact source hashes in this delivery.",
+    "input_refs": [],
+    "output_refs": [],
+    "source_git_commit": "not_recorded",
+    "publication_commit": "Recorded in the PR commit history after upload; not embedded self-referentially here."
+  },
+  "scope_and_limits": [
+    "No analysis was run for this PR.",
+    "The generation receipts record code_executed=false for these generation calls; that does not establish that later derivatives were never run.",
+    "The generated README states the driver/config/integration were not tested; retain this as an unadopted review candidate.",
+    "No patient data, analysis outputs, private paths, credentials, or Claude conversation transcript is included.",
+    "Private invocation references and request/response/source hashes support generation traceability; github_raw_verification records the publication-file checksums and comparisons."
+  ]
+,
+  "github_raw_verification": {
+    "verification_commit": "7893a40614932eeeac2dfbf37e8cb4f0edbc6776",
+    "method": "SHA-256 computed from individual files downloaded from GitHub file pages; these are raw-file byte checksums, not Git-native blob object IDs.",
+    "files": [
+      {"repository_path": "README.md", "github_raw_sha256": "0ac4a18e5a090e5a41281f3fd873160bc529ec4abf78ffb7d2d6e2365c1e75dc", "local_comparison": "no_local_counterpart"},
+      {"repository_path": "PRJ2_REVIEW.md", "github_raw_sha256": "1ce6c2ad5f7d1018451ec5a6df38c2b687ddfee71eca734bb1d05e89d7c59833", "local_payload_file": "README.md", "local_payload_sha256": "c2238941234bdafcff88640be61e76205dd797602d77b0acb1061d6152d3ffad", "local_comparison": "not_byte_identical", "note": "Derived from the preserved local overview; published Markdown formatting differs in inline-code and link-label backticks."},
+      {"repository_path": "p2/REVIEW_STATUS.md", "github_raw_sha256": "35dd4ebee77d0223f6cc1e1a22f428fbab320e949d2bfb01b89c0d254410fb81", "local_payload_file": "p2/REVIEW_STATUS.md", "local_payload_sha256": "c536f05ff894c9d4dc443d18288634fb5be9a235dc79e8a7b6dfde18809fdcc9", "local_comparison": "not_byte_identical"},
+      {"repository_path": "p2/Config_P2.R", "github_raw_sha256": "bc1ac9b9bde228ce3ae840e23689f2477c4afcc2ff7f9c80bddf8dc6742add8c", "local_payload_file": "p2/Config_P2.R", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/README_P2.md", "github_raw_sha256": "e6f72eb43152e167b598d55a79cddead914424a8a66435bb883cbf8fef10ca3b", "local_payload_file": "p2/README_P2.md", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/p2_driver.R", "github_raw_sha256": "a066d20468d490cb11f7b11ebc4e76e3f0627a3435f02bbf6bd74d3fa22808bf", "local_payload_file": "p2/p2_driver.R", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/p2_expression_summary.R", "github_raw_sha256": "99c8d2255dbf26826f1999d297ffc97eaea0adfec78413f6df120a2af8881898", "local_payload_file": "p2/p2_expression_summary.R", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/p2_fixed_score.R", "github_raw_sha256": "efe8a010026421e7fd0973331d99839fc49c6e5ece723dad78c4972dcae2d34d", "local_payload_file": "p2/p2_fixed_score.R", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/p2_spatial_niche.R", "github_raw_sha256": "35b21842dbe603fb28a95fc96c45013367a3c6114d921381a1fb4c0ad0070d41", "local_payload_file": "p2/p2_spatial_niche.R", "local_comparison": "exact_byte_match"},
+      {"repository_path": "p2/provenance.json", "github_raw_sha256": "4c287082630130bf9def4aadf196f8f19c062e5e4b0eb719af789421c99d03e2", "local_payload_file": "p2/provenance.json", "local_comparison": "exact_byte_match_before_correction", "note": "Checksum is for the version at verification_commit before this clarification was added; the current file cannot embed its own checksum."}
+    ]
+  },
+  "hash_scope_note": "The sha256 values in files[] are hashes of original local source artifacts. The six p2 code/config/README artifacts match their GitHub raw-file checksums at verification_commit; those source hashes do not cover every published file. Preserved local source artifacts were left unchanged."
+
+}
