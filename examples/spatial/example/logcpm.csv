@@ -1,0 +1,13 @@
+panel,patient,group,gene,logCPM
+Demo,D01,X,G1,1
+Demo,D01,X,G2,4
+Demo,D01,X,G3,3
+Demo,D02,Y,G1,2
+Demo,D02,Y,G2,3
+Demo,D02,Y,G3,1
+Demo,D03,Y,G1,3
+Demo,D03,Y,G2,2
+Demo,D03,Y,G3,2
+Demo,D04,X,G1,4
+Demo,D04,X,G2,1
+Demo,D04,X,G3,4

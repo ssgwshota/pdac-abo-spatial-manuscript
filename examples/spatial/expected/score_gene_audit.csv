@@ -1,0 +1,4 @@
+"panel","gene","present","n_finite","mean","sd","reason"
+"Demo","G1",TRUE,4,2.5,1.29099444873581,"OK"
+"Demo","G2",TRUE,4,2.5,1.29099444873581,"OK"
+"Demo","G3",TRUE,4,2.5,1.29099444873581,"OK"

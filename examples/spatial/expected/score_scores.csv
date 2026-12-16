@@ -1,0 +1,5 @@
+"panel","patient","group","score","n_genes_scored","status","reason"
+"Demo","D01","X",0.129099444873581,3,"COMPLETE","all_fixed_genes_finite_z"
+"Demo","D02","Y",-0.387298334620742,3,"COMPLETE","all_fixed_genes_finite_z"
+"Demo","D03","Y",-0.129099444873581,3,"COMPLETE","all_fixed_genes_finite_z"
+"Demo","D04","X",0.387298334620742,3,"COMPLETE","all_fixed_genes_finite_z"

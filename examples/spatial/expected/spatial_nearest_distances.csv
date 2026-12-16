@@ -1,0 +1,6 @@
+"panel","section","patient","core","sender_id","sender_type","distance_um","receiver_id","status","reason"
+"Demo","S1","D03","A","C08","T",NA,NA,"NO_RECEIVER","no receiver-type cell in same panel/section/patient/core"
+"Demo","S1","D02","A","C06","T",10,"C07","OK","directed centroid distance to nearest receiver in same region; tied receiver_id not guaranteed"
+"Demo","S1","D01","B","C04","T",2,"C05","OK","directed centroid distance to nearest receiver in same region; tied receiver_id not guaranteed"
+"Demo","S1","D01","A","C02","T",4,"C03","OK","directed centroid distance to nearest receiver in same region; tied receiver_id not guaranteed"
+"Demo","S1","D01","A","C01","T",5,"C03","OK","directed centroid distance to nearest receiver in same region; tied receiver_id not guaranteed"

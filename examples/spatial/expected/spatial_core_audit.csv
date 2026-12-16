@@ -1,0 +1,6 @@
+"panel","section","patient","core","n_sender","n_receiver","status"
+"Demo","S1","D04","A",0,1,"NO_SENDER"
+"Demo","S1","D03","A",1,0,"NO_RECEIVER"
+"Demo","S1","D02","A",1,1,"OK"
+"Demo","S1","D01","B",1,1,"OK"
+"Demo","S1","D01","A",2,1,"OK"
