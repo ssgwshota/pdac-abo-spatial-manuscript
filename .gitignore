@@ -69,8 +69,10 @@ renv/library/
 
 # --- synthetic example data and reference outputs are part of the repository ---
 !examples/**/*.csv
+!examples/additional/synthetic/**/*.tsv
 
 # --- demo outputs ---
 demo_output/
 demo_clinical/
+demo_additional/
 Rplots.pdf

@@ -67,5 +67,18 @@ run("Supplementary Figure 1a,b",
             paste0("V4PRJ2_F01_RMST_TV_OUTPUT=", shQuote(file.path(out, "supplementary_figure1ab"))),
             "V4PRJ2_F01_RMST_TV_BOOT=200", "V4PRJ2_F01_RMST_TV_ADJ_BOOT=50"))
 
+# Supplementary Figure 1b,c (run inside scripts/01_clinical, like the manuscript runs)
+s1bc <- file.path(out, "supplementary_figure1bc")
+stopifnot(dir.create(s1bc))
+curve <- file.path(out, "supplementary_figure1ab", "02_results", "TIME_VARYING_EFFECT_CURVE.tsv")
+env1bc <- c(paste0("SUPPFIG1_CLINICAL=", shQuote(table_path)),
+            paste0("SUPPFIG1_TV_CURVE=", shQuote(curve)),
+            paste0("SUPPFIG1_OUT=", shQuote(s1bc)))
+old_wd <- setwd(scripts)
+run("Supplementary Figure 1b (reproduction)", "supplementary_figure1b_time_varying_reproduction.R", env = env1bc)
+run("Supplementary Figure 1c", "supplementary_figure1c_time_varying_treatment_sensitivity.R", env = env1bc)
+run("Supplementary Figure 1b,c display", "supplementary_figure1bc_render.R", env = env1bc)
+setwd(old_wd)
+
 message("PASS: all clinical scripts completed on the synthetic table.")
 message("Results: ", out)
