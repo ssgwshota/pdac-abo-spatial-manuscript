@@ -1,0 +1,68 @@
+# This repository contains code only.
+# Data, results, logs and site-specific configuration must never be committed.
+
+# --- local configuration (copy config/config.example.R to config/config.R) ---
+config/config.R
+config/*.local.*
+.env
+*.secret*
+
+# --- data ---
+data/
+raw/
+input/
+*.csv
+*.tsv
+*.txt.gz
+*.csv.gz
+*.tsv.gz
+*.xlsx
+*.xls
+*.rds
+*.RDS
+*.Rds
+*.rda
+*.RData
+*.h5
+*.h5ad
+*.hdf5
+*.loom
+*.zarr/
+*.parquet
+*.mtx
+*.mtx.gz
+*.ome.tif
+*.ome.tiff
+*.tif
+*.tiff
+*.zip
+*.tar
+*.tar.gz
+
+# --- results and figures ---
+results/
+output/
+outputs/
+figures/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# --- logs and job records ---
+logs/
+*.log
+*.o[0-9]*
+*.e[0-9]*
+*.out
+*.err
+
+# --- environment / editor ---
+.Rhistory
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+renv/library/
