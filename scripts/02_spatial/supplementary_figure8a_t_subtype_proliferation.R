@@ -1,0 +1,31 @@
+suppressPackageStartupMessages({library(data.table);library(ggplot2)})
+src<-'output/pdf/Figure345_additions_20260915/Figure5/T_subtype_proliferation13.tsv'
+out<-'output/pdf/Figure345_panel_finalization_20260915/F5-S01';dir.create(out,recursive=TRUE,showWarnings=FALSE)
+d<-fread(src)[is.finite(score)]
+stopifnot(all(d$n_genes==13),all(d$n_cells>=30),!anyDuplicated(d[,.(panel_source,subtype,patient_id)]))
+groups<-c('O_SFT','O_NAT','NonO_SFT','NonO_NAT')
+pal<-c(O_SFT='#1F77B4',O_NAT='#76B7E5',NonO_SFT='#2CA25F',NonO_NAT='#8AA62F')
+d[,group4:=factor(group4,groups)];d[,subtype:=factor(subtype,c('CD8_T','CD4_T','T_cell'))]
+n<-d[,.(n=.N),by=.(panel_source,subtype,group4)]
+av<-unique(d[,.(panel_source,subtype)])
+missing<-CJ(panel_source=c('2K','5K'),subtype=c('CD8_T','CD4_T','T_cell'))[!av,on=.(panel_source,subtype)]
+missing[,subtype:=factor(subtype,levels(d$subtype))]
+db<-merge(d,n[n>=3],by=c('panel_source','subtype','group4'))
+med<-d[,.(med=median(score)),by=.(panel_source,subtype,group4)]
+yr<-range(d$score);span<-diff(yr);top<-yr[2]+.15*span
+fig<-ggplot(d,aes(group4,score))+
+ geom_hline(yintercept=0,color='grey85',linewidth=.3)+
+ geom_point(aes(color=group4),position=position_jitter(width=.08,height=0,seed=21),size=2,alpha=.75)+
+ geom_boxplot(data=db,width=.42,fill=NA,color='#444444',linewidth=.5,outlier.shape=NA)+
+ geom_point(data=med,aes(y=med),shape=95,size=5,color='#333333')+
+ geom_text(data=n,aes(y=top,label=paste0('n=',n)),size=2.7,color='grey35')+
+ geom_text(data=missing,aes(x=2.5,y=0),label='Unavailable in filtered source',inherit.aes=FALSE,size=3,color='grey45')+
+ facet_grid(panel_source~subtype)+scale_color_manual(values=pal,guide='none')+
+ scale_x_discrete(drop=FALSE,labels=c('O\nSFT','O\nNAT','Non-O\nSFT','Non-O\nNAT'))+
+ coord_cartesian(ylim=c(yr[1]-.08*span,top+.08*span))+
+ labs(x=NULL,y='TLS-internal subtype proliferation-associated score\nMean gene-wise z-score (13 genes)')+
+ theme_classic(base_size=10)+theme(strip.background=element_blank(),strip.text=element_text(face='bold'),axis.text.x=element_text(size=8),panel.spacing=grid::unit(1,'lines'))
+ggsave(file.path(out,'TLS_T_subtype_proliferation.pdf'),fig,width=10,height=5.7,device=pdf,useDingbats=FALSE)
+fwrite(d,file.path(out,'SOURCE_DATA.tsv'),sep='\t');fwrite(n,file.path(out,'PATIENT_COUNTS.tsv'),sep='\t');print(n)
+files<-c(src,'outputs/figure4_immune_organization_addon_v1/tcell_priority.R','outputs/figure345_panel_finalization_20260915/clean_F5_S01.R')
+fwrite(data.table(file=files,md5=unname(tools::md5sum(files))),file.path(out,'PROVENANCE.tsv'),sep='\t')

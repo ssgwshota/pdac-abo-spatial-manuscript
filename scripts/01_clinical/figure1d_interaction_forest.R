@@ -223,7 +223,7 @@ validation_lines <- c(
   "Claim boundary: observed association heterogeneity only"
 )
 writeLines(validation_lines, file.path(out, "results", "VALIDATION.txt"))
-writeLines("COMPLETED; independent visual review pending", file.path(out, "STATUS.txt"))
+writeLines("COMPLETED", file.path(out, "STATUS.txt"))
 capture.output(sessionInfo(), file = file.path(out, "provenance", "sessionInfo.txt"))
 
 cmd <- commandArgs(trailingOnly = FALSE)

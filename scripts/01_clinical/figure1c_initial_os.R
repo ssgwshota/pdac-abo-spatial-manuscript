@@ -73,7 +73,7 @@ for(i in seq_len(nrow(risk))){
  stopifnot(length(z)==1,z==risk$n_risk[i])
 }
 writeLines(c('# Figure 1A: clinical definition resolved','',
- 'User confirmed: NAT means planned neoadjuvant treatment. S-1 used solely for surgical waiting-time adjustment is not NAT.',
+ 'NAT means planned neoadjuvant treatment. S-1 used solely for surgical waiting-time adjustment is not NAT.',
  'One registered NAT=0 case received preoperative S-1 for waiting-time adjustment. Its initial-treatment OS exceeds postoperative OS by 35 days, exactly matching the recorded date difference.',
  'Retain the source classification and endpoint values. Universal equality of the two OS endpoints is not a valid requirement for this cohort.',
  'The treatment note explains the discrepancy; the exact S-1 start date has not been independently verified against medication records.',
@@ -88,5 +88,5 @@ capture.output(sessionInfo(),file=file.path(out,'provenance','sessionInfo.txt'))
 writeLines(c('PASS: input hash and cohort counts','PASS: one explained 35-day time-origin difference','PASS: risk table checked against direct counts','No historical P-value or survival-direction gate'),file.path(out,'results','VALIDATION.txt'))
 files<-list.files(out,recursive=TRUE,full.names=TRUE)
 write.table(data.frame(path=substring(files,nchar(out)+2),sha256=vapply(files,function(f)digest::digest(file=f,algo='sha256'),character(1))),file.path(out,'provenance','MANIFEST.tsv'),sep='\t',quote=FALSE,row.names=FALSE)
-writeLines('COMPLETED; visual review pending',file.path(out,'STATUS.txt'))
+writeLines('COMPLETED',file.path(out,'STATUS.txt'))
 cat('OUTPUT:',out,'\nP:',format(p,digits=16),'\n')
